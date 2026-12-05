@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [0.3.1](https://github.com/lukso-network/lsp-utils/compare/v0.3.0...v0.3.1) (2026-12-05)
+
+
+### Bug Fixes
+
+* **docs:** correct README module links and add LSP23 ([03ec5fc](https://github.com/lukso-network/lsp-utils/commit/03ec5fcc0d8f49d23117a07e06ac1ce4ec957a44))
+
 ## [0.3.0](https://github.com/lukso-network/lsp-utils/compare/v0.2.0...v0.3.0) (2026-12-04)
 
 
